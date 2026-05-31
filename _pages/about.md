@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi, this is Zekai Shen(申泽楷)'s Home Page I received the B.S. degree from Beijing Jiaotong University, in 2022. I am currently pursuing my PhD degree in [School of Computer Science and Engineering](https://www.scse.uestc.edu.cn/), [UESTC](https://www.uestc.edu.cn/). 
+Hi, this is Zekai Shen(申泽楷)'s Home Page. I am currently pursuing my PhD degree in [School of Computer Science and Engineering](https://www.scse.uestc.edu.cn/), [UESTC](https://www.uestc.edu.cn/). Before joining UESTC,  I received the B.S. degree and M.S. degree from Beijing Jiaotong University. 
 
 My research interest includes **Spatial-Temporal Data Mining** and **Uncertainty Quantification**. 
 
