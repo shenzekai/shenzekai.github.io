@@ -58,7 +58,7 @@ Shengnan Guo; Youfang Lin; Letian Gong; Chenyu Wang; Zeyu Zhou; **Zekai Shen**; 
 4. Outstanding Graduates of Beijing Jiaotong University, 2025
 
 # 📖 Educations
-- <a href="https://bjtu.edu.cn/"><img class="jpg" src="../images/BJTU.png" width="46pt"></a> *2025.00 - 2029.06(expected)*,  PhD, University of Electronic Science and Technology of China(UESTC).
+- <a href="https://www.uestc.edu.cn//"><img class="jpg" src="../images/UESTC.webp" width="46pt"></a> *2025.00 - 2029.06(expected)*,  PhD, University of Electronic Science and Technology of China(UESTC).
 - <a href="https://bjtu.edu.cn/"><img class="jpg" src="../images/BJTU.png" width="46pt"></a> *2022.06 - 2025.06*,  Master,  Beijing Jiaotong University, supervised by [Shengnan Guo](https://faculty.bjtu.edu.cn/9685/) and [Huaiyu Wan](https://faculty.bjtu.edu.cn/8793/).
 - <a href="https://bjtu.edu.cn/"><img class="jpg" src="../images/BJTU.png" width="46pt"></a> *2018.09 - 2022.06*, Undergraduate,  Beijing Jiaotong University. 
 
