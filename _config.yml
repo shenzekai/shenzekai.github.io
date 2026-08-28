@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Zekai Shen(申泽楷)"
-description              : "Master Student in BJTU. "
+description              : "PhD Student in UESTC. "
 repository               : "ShenZekai/shenzekai.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Zekai Shen(申泽楷)"
   avatar           : "images/android-chrome-512x512.jpg"
-  bio              : "BJTU"
+  bio              : "STLearner"
   location         : "Beijing, China"
   employer         :
   pubmed           :  

@@ -29,7 +29,7 @@ I“m willing to share interesting papers about **spatial-temporal data** and **
 
 # 🎉 <font color='red'>News</font>
 
-* Paper "Towards An Efficient and Effective En Route Travel Time Estimation Framework" is accepted by **DASFAA 2025**! Thanks to my advisors and friends.
+* 2025-01 Paper "Towards An Efficient and Effective En Route Travel Time Estimation Framework" is accepted by **DASFAA 2025**! Thanks to my advisors and friends.
 
 # 📝 Publications 
 
@@ -44,10 +44,11 @@ Shengnan Guo; Youfang Lin; Letian Gong; Chenyu Wang; Zeyu Zhou; **Zekai Shen**; 
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">2025 DASFAA</div><img src='../images/UQERTTE.jpg' alt="SSTBAN" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
-[Towards An Efficient and Effective En Route Travel Time Estimation Framework](https://arxiv.org/abs/2504.04086)\\
+[Towards An Efficient and Effective En Route Travel Time Estimation Framework](https://link.springer.com/chapter/10.1007/978-981-95-3830-0_45)\\
 **Zekai Shen**, Haitao Yuan, Xiaowei Mao, Congkang Lv, Shengnan Guo, Youfang Lin, Huaiyu Wan.
 </div>
 </div>
+
 
 
 # 🎖 Honors and Awards
@@ -58,7 +59,7 @@ Shengnan Guo; Youfang Lin; Letian Gong; Chenyu Wang; Zeyu Zhou; **Zekai Shen**; 
 4. Outstanding Graduates of Beijing Jiaotong University, 2025
 
 # 📖 Educations
-- <a href="https://www.uestc.edu.cn//"><img class="jpg" src="../images/UESTC.webp" width="46pt"></a> *2025.00 - 2029.06(expected)*,  PhD, University of Electronic Science and Technology of China(UESTC).
+- <a href="https://www.uestc.edu.cn//"><img class="jpg" src="../images/UESTC.webp" width="46pt"></a> *2025.06 - 2029.06(expected)*,  PhD, University of Electronic Science and Technology of China(UESTC).
 - <a href="https://bjtu.edu.cn/"><img class="jpg" src="../images/BJTU.png" width="46pt"></a> *2022.06 - 2025.06*,  Master,  Beijing Jiaotong University, supervised by [Shengnan Guo](https://faculty.bjtu.edu.cn/9685/) and [Huaiyu Wan](https://faculty.bjtu.edu.cn/8793/).
 - <a href="https://bjtu.edu.cn/"><img class="jpg" src="../images/BJTU.png" width="46pt"></a> *2018.09 - 2022.06*, Undergraduate,  Beijing Jiaotong University. 
 
